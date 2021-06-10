@@ -1,0 +1,9 @@
+### Engineering is the art of creating while inventing as little as possible. To that end, I've borrowed some designs that I really like, because they work really well.
+
+The overall concept comes from [[L-36.com|https://l-36.com/DIY-boat-monitoring-system.php]]. Allen did most of the heavy lifting re: system architecture. I'm just trying to build my bring-a-product-to-manufacturability muscles. Still, I expect to deviate quite a bit from the original design. Some of that is personal bias, some of that is a consequence of different end-goals for the end-product.
+
+For the logic level shifting, I have used verbatim the logic level shifter used in the e.g. [[Sparkfun|https://www.sparkfun.com/products/12009]] or [[Adafruit|https://www.adafruit.com/product/757]] shifters. This is a design I use constantly, and I trust it.
+
+My ADC implementation uses Adafruit's breakout board for the [[ADS1115|https://learn.adafruit.com/adafruit-4-channel-adc-breakouts]]. I don't have a lot of experience with designing ADCs at this time, so I went with a design I've used both as a breakout and in my professional designs. I may revisit this decision before board fab, because I'd really like this functionality to just _sing_. As it stands, it sort of awkwardly and half-heartedly _toots_. Simply meeting expectations is not why we do the things we do.
+
+My basic relay control (including the optocouplers) came from [[this stack exchange answer|https://electronics.stackexchange.com/a/449886]]. I've seen this design used elsewhere, but this was the first time I really engaged with relays and optocouplers. I'm sure I'll find room for improvement, but for now I'm ok with it.
